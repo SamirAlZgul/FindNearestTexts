@@ -1,0 +1,8 @@
+.venv/
+.idea/
+/Notebooks_for_proj/
+/src/wandb
+/use_pretrained_model/wandb
+main.py
+/src/__pycache__/
+/src/model_versions/wandb
